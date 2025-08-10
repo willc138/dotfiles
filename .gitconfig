@@ -1,39 +1,40 @@
 [credential]
-	helper = store
+  helper = store
 [core]
-	autocrlf = false
-	pager = diff-so-fancy | less --tabs=4 -RFX
-	editor = vim
+  autocrlf = false
+  pager = diff-so-fancy | less --tabs=4 -RFX
+  editor = vim
 [alias]
-	vimdiff = difftool -y -t vimdiff
-	pushu = "!pushu() { git push -u origin $(git rev-parse --abbrev-ref HEAD); }; pushu"
-	logo = log --oneline
-	lg = log --all --graph --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(bold yellow)%d%C(reset)%n''          %C(white)%s%C(reset) %C(dim white)- %an%C(reset)'
-	lgb = log --graph --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(bold yellow)%d%C(reset)%n''          %C(white)%s%C(reset) %C(dim white)- %an%C(reset)'
-    setcrlf="config --global core.autocrlf true"
-    unsetcrlf="config --global core.autocrlf false"
+  vimdiff = difftool -y -t vimdiff
+  pushu = "!pushu() { git push -u origin $(git rev-parse --abbrev-ref HEAD); }; pushu"
+  logo = log --oneline
+  lg = log --all --graph --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(bold yellow)%d%C(reset)%n''          %C(white)%s%C(reset) %C(dim white)- %an%C(reset)'
+  lgb = log --graph --format=format:'%C(bold blue)%h%C(reset) - %C(bold cyan)%aD%C(reset) %C(bold green)(%ar)%C(reset)%C(bold yellow)%d%C(reset)%n''          %C(white)%s%C(reset) %C(dim white)- %an%C(reset)'
+  setcrlf="config --global core.autocrlf true"
+  unsetcrlf="config --global core.autocrlf false"
+  pushall="!git remote | xargs -L1 git push --all"
 [difftool]
-	trustExitCode = true
+  trustExitCode = true
 [mergetool]
-	trustExitCode = true
+  trustExitCode = true
 [color]
-	ui = true
-	status = true
-	branch = true
+  ui = true
+  status = true
+  branch = true
 [color "diff"]
-	meta = 11
-	frag = magenta bold
-	commit = yellow bold
-	old = red bold
-	new = green bold
-	whitespace = red reverse
+  meta = 11
+  frag = magenta bold
+  commit = yellow bold
+  old = red bold
+  new = green bold
+  whitespace = red reverse
 [color "diff-highlight"]
-	oldNormal = red bold
-	oldHighlight = red bold 52
-	newNormal = green bold
-	newHighlight = green bold 22
+  oldNormal = red bold
+  oldHighlight = red bold 52
+  newNormal = green bold
+  newHighlight = green bold 22
 [pull]
-	rebase = false
+  rebase = false
 [user]
-	name = willc138
-	email = william@kava.sh
+  name = willc138
+  email = william@kava.sh
