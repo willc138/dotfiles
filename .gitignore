@@ -2,7 +2,8 @@
 /*
 
 # Whitelist
-!.README.md
+!README.md
+!LICENSE
 !.gitconfig
 !.gitignore
 !.vimrc
