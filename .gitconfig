@@ -35,6 +35,4 @@
   newHighlight = green bold 22
 [pull]
   rebase = false
-[user]
-  name = willc138
-  email = william@kava.sh
+
